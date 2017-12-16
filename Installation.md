@@ -6,8 +6,8 @@
 
 - [First steps](#first-steps)
 
-  - [Test `PyFunceble` execution](#test-PyFunceble-execution)
-  - [Setup `PyFunceble`](#setup-PyFunceble)
+  - [Test `PyFunceble` execution](test-pyfunceble-execution)
+  - [Setup `PyFunceble`](#setup-pyfunceble)
 
 --------------------------------------------------------------------------------
 
