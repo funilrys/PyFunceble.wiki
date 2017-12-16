@@ -1,1 +1,13 @@
 Welcome to the PyFunceble wiki!
+
+Before anything, please consider **PyFunceble** as the little sister of **_[Funceble](https://github.com/funilrys/funceble)_**. Indeed, I started to write **_Funceble_** months ago but as I wanted to write something helpful and also improve my Bash/Shell skills, I decided to write it in Shell/Bash.
+
+I personally think that **_Funceble_** is great but the reality is that it's not portable as Bash is not supported by Windows (for a non-developer user) and it's hard to program around it as a bash sub-process is always needed.
+
+So the main objective behind **_PyFunceble_** was and is, as the project name suggests, to port **_Funceble_** into Python in order to have a faster, more readable and reusable script/module to check if domains name or IPv4 addresses are still alive.
+
+So you may ask yourself _"what changed and what's new?"_ There's two way to answer that question, the code or algorithm side, and the usage side.
+
+In the usage side, from a terminal, nothing changed. We still return **ACTIVE, INACTIVE and INVALID** and the arguments of the script didn't change. The only thing that changed on that side is that now **PyFunceble** can be imported and used inside another Python script which is just a big improvement and of course awesome. In the code or algorithm side, everything changed. As Python is for sure different from Bash/Shell, the code is for sure different. One example is the way we read and use an array which I found easier in Python rather than Bash/Shell.
+
+But if you prefer Bash/Shell over Python, you'll be glad to know that some code improvements I wrote into **PyFunceble** are coming soon into **_Funceble_**.
