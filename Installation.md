@@ -69,7 +69,7 @@ Please run the installation script first.
 You can run it with: /home/funilrys/Repository/PyFunceble/tool.py -i
 ```
 
-If you get a similar output, congratulation :tada::tada: **PyFunceble** is working perfectly you can continue to the [next part](#setup-PyFunceble)!! :clap::clap:
+If you get a similar output, congratulation :tada::tada: **PyFunceble** is working perfectly you can continue to the [next part](#setup-pyfunceble)!! :clap::clap:
 
 If not, please fill an issue [here](https://github.com/funilrys/PyFunceble/issues/new?title=`PyFunceble`%20not%20working%20correctly) or try to continue in order to try to locate where the problem is.
 
