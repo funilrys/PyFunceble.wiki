@@ -1,3 +1,5 @@
+Please note that this page doesn't apply in the case that you use **PyFunceble** inside another Python script.
+
 # Table of content
 
 - [Get the script](#get-the-script)
