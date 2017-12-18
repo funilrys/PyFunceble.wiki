@@ -1,3 +1,12 @@
+# Table of Content
+
+- [From a Python script or module](#from-a-python-script-or-module)
+
+  - [Version requirement](#version-requirement)
+  - [`import` recommendation](#import-recommendation)
+  - [Basic example](#basic-example)
+  - [Loop example](#loop-example)
+
 # From a Python script or module
 
 Before continuing reading this part, You should know that I consider that you can speak in Python. If it's not the case, well, it's the time to [learn Python](http://www.learnpython.org/) :wink:
@@ -32,7 +41,7 @@ print(PyFunceble(domain='google.com').test())
 
 ## Loop example
 
-This part is unnecessary but I wanted to documented this case :smile:
+This part is unnecessary but I wanted to document it :smile:
 
 ```python
 """
