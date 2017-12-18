@@ -1,0 +1,28 @@
+I would like to thank those awesome organization and people for
+
+- Their current work
+- Their awesome repository
+- Their support
+- Their promotion
+- Their testings reports
+- Their breaking reports 
+- Their contributions 
+
+which helped and/or still help me build and or test **[Funceble](https://github.com/funilrys/funceble)** and or **[PyFunceble](https://github.com/funilrys/PyFunceble)**.
+
+```
+ _______ _                 _          _                              _ 
+|__   __| |               | |        | |                            | |
+   | |  | |__   __ _ _ __ | | _____  | |_ ___    _   _  ___  _   _  | |
+   | |  | '_ \ / _` | '_ \| |/ / __| | __/ _ \  | | | |/ _ \| | | | | |
+   | |  | | | | (_| | | | |   <\__ \ | || (_) | | |_| | (_) | |_| | |_|
+   |_|  |_| |_|\__,_|_| |_|_|\_\___/  \__\___/   \__, |\___/ \__,_| (_)
+                                                  __/ |                
+                                                 |___/                 
+```
+
+- Adam Warner - [@PromoFaux](https://github.com/PromoFaux)
+- Mitchell Krog - [@mitchellkrogza](https://github.com/mitchellkrogza)
+- Pi-Hole - [@pi-hole](https://github.com/pi-hole/pi-hole)
+- SMed79 - [@SMed79](https://github.com/SMed79)
+
