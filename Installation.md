@@ -2,6 +2,20 @@ Please note that this page doesn't apply in the case that you use **PyFunceble**
 
 # Table of content
 
+- [Requirements](#requirements)
+
+  - [Python 3.x](#python-3x)
+  - [`argparse`](#argparse)
+  - [`colorama`](#colorama)
+  - [`json`](#json)
+  - [`os`](#os)
+  - [`re`](#re)
+  - [`requests`](#requests)
+  - [`socket`](#socket)
+  - [`subprocess`](#subprocess)
+  - [`sys`](#sys)
+  - [`time`](#time)
+
 - [Get the script](#get-the-script)
 
   - [From GitHub](#from-github)
