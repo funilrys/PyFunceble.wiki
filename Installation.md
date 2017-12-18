@@ -13,6 +13,68 @@ Please note that this page doesn't apply in the case that you use **PyFunceble**
 
 --------------------------------------------------------------------------------
 
+# Requirements
+
+Here is the list of requirements:
+
+- Python 3.x
+- `argparse`
+- `colorama`
+- `json`
+- `os`
+- `re`
+- `requests`
+- `socket`
+- `subprocess`
+- `sys`
+- `time`
+
+## Python 3.x
+
+Well as we use for example `print('hello',end=' ')` and as I wanted to give a priority to Python 3 as Python 2 come soon to its ends of support, Python 3 is required.
+
+## `argparse`
+
+We use `argparse` to get the [arguments passed to the script](https://github.com/funilrys/PyFunceble/blob/ea9e85e04279fee761f292d85bdeca1928f22ce1/PyFunceble.py#L2147).
+
+## `colorama`
+
+As I think that coloration is good and as `colorama` offer a portable solution, we requires it.
+
+## `json`
+
+As we return data into a [JSON format](https://github.com/funilrys/PyFunceble/blob/ea9e85e04279fee761f292d85bdeca1928f22ce1/PyFunceble.py#L1974), `json` is required.
+
+## `os`
+
+Well this one should be there by default but as we explicitly import it, it's in this list.
+
+## `re`
+
+As regex is used to [extract](https://github.com/funilrys/PyFunceble/blob/ea9e85e04279fee761f292d85bdeca1928f22ce1/PyFunceble.py#L1842) and or [format](https://github.com/funilrys/PyFunceble/blob/ea9e85e04279fee761f292d85bdeca1928f22ce1/PyFunceble.py#L1737) the expiration date, `re` is required.
+
+## `requests`
+
+As use `requests` when calling [`Lookup()`](https://github.com/funilrys/PyFunceble/blob/ea9e85e04279fee761f292d85bdeca1928f22ce1/PyFunceble.py#L1078) methods, `requests` is required.
+
+## `socket`
+
+As we use `socket` when calling [`Lookup()`](https://github.com/funilrys/PyFunceble/blob/ea9e85e04279fee761f292d85bdeca1928f22ce1/PyFunceble.py#L1078) methods, `socket` is required.
+
+## `subprocess`
+
+As we have can [call system command line tool](https://github.com/funilrys/PyFunceble/blob/ea9e85e04279fee761f292d85bdeca1928f22ce1/PyFunceble.py#L1921) like `git` if needed, `subprocess` is required.
+
+## `sys`
+
+Well this one should be there by default but as we explicitly import it, it's in this list.
+
+## `time`
+
+Well this one should be there by default but as we explicitly import it, it's in this list.
+
+--------------------------------------------------------------------------------
+
 # Get the script
 
 ## From GitHub
