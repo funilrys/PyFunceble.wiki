@@ -45,15 +45,15 @@ Here is the list of requirements:
 
 ## Python 3.x
 
-Well as we use for example `print('hello',end=' ')` and as I wanted to give a priority to Python 3 as Python 2 come soon to its ends of support, Python 3 is required.
+As we use for example `print('hello',end=' ')` which does not exist in Python 2.x and as I wanted to give a priority to Python 3, Python 3 is required.
 
 ## `argparse`
 
-We use `argparse` to get the [arguments passed to the script](https://github.com/funilrys/PyFunceble/blob/ea9e85e04279fee761f292d85bdeca1928f22ce1/PyFunceble.py#L2147).
+As we need to get arguments from the command line, I choose to use `argparse` to [get them](https://github.com/funilrys/PyFunceble/blob/ea9e85e04279fee761f292d85bdeca1928f22ce1/PyFunceble.py#L2147).
 
 ## `colorama`
 
-As I think that coloration is good and as `colorama` offer a portable solution, we requires it.
+As I wanted to add some coloration, I choose `colorama` for the job as it offer a portable solution.
 
 ## `json`
 
@@ -69,7 +69,7 @@ As regex is used to [extract](https://github.com/funilrys/PyFunceble/blob/ea9e85
 
 ## `requests`
 
-As use `requests` when calling [`Lookup()`](https://github.com/funilrys/PyFunceble/blob/ea9e85e04279fee761f292d85bdeca1928f22ce1/PyFunceble.py#L1078) methods, `requests` is required.
+As we use `requests` when calling all [`Lookup()`](https://github.com/funilrys/PyFunceble/blob/ea9e85e04279fee761f292d85bdeca1928f22ce1/PyFunceble.py#L1078) methods, `requests` is required.
 
 ## `socket`
 
