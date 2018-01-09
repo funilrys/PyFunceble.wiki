@@ -4,6 +4,43 @@ As `PyFunceble.py` have several columns, it's may be a good idea to document the
 
 # Table of Content
 
+- [Domains](#domains)
+- [Status](#status)
+
+  - [ACTIVE](#active)
+  - [INACTIVE](#inactive)
+  - [INVALID](s#invalid)
+
+- [Expiration Date](#expiration-date)
+
+  - [Unknown](#unknown)
+  - [A date](#a-date)
+
+- [Source](#source)
+
+  - [HTTP Code](#http-code)
+  - [IANA](#iana)
+  - [NSLOOKUP](#nslookup)
+  - [SPECIAL](#special)
+
+    - [Context](#context)
+    - [List of `SPECIAL` cases](#list-of-special-cases)
+
+      - [`*.blogspot.*`](#blogspot)
+      - [`*.canalblog.com`](#canalblogcom)
+      - [`*.doubleclick.net`](#doubleclicknet)
+      - [`*.liveadvert.com`](#liveadvertcom)
+      - [`*.skyrock.com`](#skyrockcom)
+      - [`*.tumblr.com`](#tumblrcom)
+
+- [HTTP Code](https://github.com/funilrys/PyFunceble/wiki/Columns#http-code-1)
+
+  - [List of categorized HTTP status code](https://github.com/funilrys/PyFunceble/wiki/Columns#list-of-categorized-http-status-code)
+
+    - [As active](https://github.com/funilrys/PyFunceble/wiki/Columns#as-active)
+    - [As potentially active](https://github.com/funilrys/PyFunceble/wiki/Columns#as-potentially-active)
+    - [As inactive or potentially inactive](https://github.com/funilrys/PyFunceble/wiki/Columns#as-inactive-or-potentially-inactive)
+
 --------------------------------------------------------------------------------
 
 # Domains
