@@ -1,5 +1,10 @@
 # Table of Content
 
+- [From a terminal](#from-a-terminal)
+
+  - [`tool.py`](#toolpy)
+  - [`PyFunceble.py`](#pyfunceblepy)
+
 - [From a Python script or module](#from-a-python-script-or-module)
 
   - [Version requirement](#version-requirement)
