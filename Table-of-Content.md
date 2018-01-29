@@ -1,5 +1,6 @@
 - [Home](https://github.com/funilrys/PyFunceble/wiki)
 - [Code of Conduct](https://github.com/funilrys/PyFunceble/wiki/Code-of-Conduct)
+- [Logic representation](https://github.com/funilrys/PyFunceble/wiki/Logic-representation)
 - [Installation](https://github.com/funilrys/PyFunceble/wiki/Installation)
 
   - [Requirements](https://github.com/funilrys/PyFunceble/wiki/Installation#requirements)
