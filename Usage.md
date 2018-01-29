@@ -7,6 +7,127 @@
   - [Basic example](#basic-example)
   - [Loop example](#loop-example)
 
+# From a terminal
+
+## `tool.py`
+
+```
+usage: tool.py [-h] [--autosave-minutes AUTOSAVE_MINUTES] [-c]
+               [--commit-autosave-message COMMIT_AUTOSAVE_MESSAGE]
+               [--commit-results-message COMMIT_RESULTS_MESSAGE] [-del]
+               [--dev] [--directory-structure] [-i] [--iana] [-p] [-q]
+               [--share-logs] [--stable] [-t TIMEOUT] [-u] [-v]
+
+This is the tool that comes with the awesome PyFunceble !!"
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --autosave-minutes AUTOSAVE_MINUTES
+                        Replace the minimum of minutes before we start
+                        commiting to upstream under Travis CI.
+  -c, --clean           Clean all files under output.
+  --commit-autosave-message COMMIT_AUTOSAVE_MESSAGE
+                        Replace the default autosave commit message.
+  --commit-results-message COMMIT_RESULTS_MESSAGE
+                        Replace the default results (final) commit message.
+  -del, --delete        Uninstall PyFunceble and all its components.
+  --dev                 Activate the download of the developement version of
+                        PyFunceble.
+  --directory-structure
+                        Generate the directory and files that are needed and
+                        which does not exist in the current directory.
+  -i, --installation    Execute the installation script.
+  --iana                Update `iana-domains-db`.
+  -p, --production      Prepare the repository for production.
+  -q, --quiet           Split outputed files.
+  --share-logs, -sl     Activate the sharing of logs to an API which helps
+                        manage logs in order to make PyFunceble a better
+                        script.
+  --stable              Activate the download of the stable version of
+                        PyFunceble.
+  -t TIMEOUT, --timeout TIMEOUT
+                        Set the default timeout in seconds.
+  -u, --update          Update the scripts
+  -v, --version         show program's version number and exit
+
+Crafted with ♥ by Nissar Chababy (Funilrys)
+```
+
+## `PyFunceble.py`
+
+```
+usage: PyFunceble.py [-a] [--cmd-before-end CMD_BEFORE_END] [-c] [-d DOMAIN]
+                     [-db] [--debug] [-f FILE] [--filter FILTER] [-ex]
+                     [--help] [-h] [--http] [-ip IP] [--less] [-n] [-nl] [-nu]
+                     [-nw] [-p] [--plain] [-q] [-s] [--split] [-t TIMEOUT]
+                     [--travis] [-v]
+
+A tool to check domains or IP availability (ACTIVE, INACTIVE, INVALID). Also
+described as "[an] excellent script for checking ACTIVE and INACTIVE domain
+names"
+
+optional arguments:
+  -a, --all             Output all available informations on screen.
+                        Current value: False
+  --cmd-before-end CMD_BEFORE_END
+                        Pass a command before the results (final) commit of
+                        travis mode. Current value: ''
+  -c, --auto-continue, --continue
+                        Switch the value of the auto continue mode.
+                        Current value: True
+  -d DOMAIN, --domain DOMAIN
+                        Analyze the given domain.
+  -db, --database       Switch the value of the usage of a database to store
+                        inactive domains of the currently tested list.
+                        Current value: True
+  --debug               Switch the value of the debug mode. Current
+                        value: False
+  -f FILE, --file FILE  Test a file with a list of domains.
+  --filter FILTER       Domain to filter.
+  -ex, --execution      Switch the dafault value of the execution time
+                        showing. Current value: False
+  --help                Show this help message and exit.
+  -h, --host            Switch the value of the generation of hosts file.
+                        Current value: True
+  --http                Switch the value of the usage of HTTP code.
+                        Current value: True
+  -ip IP                Change the ip to print in host file. Current
+                        value: '0.0.0.0'
+  --less                Output less informations on screen. Current
+                        value: True
+  -n, --no-files        Switch the value the production of output files.
+                        Current value: False
+  -nl, --no-logs        Switch the value of the production of logs files in
+                        case we encounter some errors. Current value:
+                        True
+  -nu, --no-unified     Switch the value of the production of result.txt as
+                        unified result under the output directory.
+                        Current value: True
+  -nw, --no-whois       Switch the value the usage of whois to test domain's
+                        status. Current value: False
+  -p, --percentage      Switch the value of the percentage output mode.
+                        Current value: True
+  --plain               Switch the value of the generation of the plain list
+                        of domain. Current value: False
+  -q, --quiet           Run the script in quiet mode. Current value:
+                        False
+  -s, --simple          Switch the value of the simple output mode.
+                        Current value: False
+  --split               Switch the valur of the split of the generated output
+                        files. Current value: True
+  -t TIMEOUT, --timeout TIMEOUT
+                        Switch the value of the timeout. Current
+                        value: 3
+  --travis              Activate the travis mode. Current value:
+                        False
+  -v, --version         show program's version number and exit
+
+Crafted with ♥  by Nissar Chababy (Funilrys) with the
+help of https://git.io/vND4m && https://git.io/vND4a
+```
+
+
+
 # From a Python script or module
 
 Before continuing reading this part, You should know that I consider that you can speak in Python. If it's not the case, well, it's the time to [learn Python](http://www.learnpython.org/) :wink:
