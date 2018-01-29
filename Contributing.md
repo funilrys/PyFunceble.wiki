@@ -17,7 +17,7 @@ All your commits should be signed with **PGP** _(Please read more [here](https:/
 
 Please note the usage of `-S` into the commit command which means that we sign the commit. The usage of `./tool.py -p` ensure that you don't break the code for everyone.
 
-# Code convention
+# Coding conventions
 
 - We indend using tabs.
 - We make sure that a method, a function and a class has a doctring.
