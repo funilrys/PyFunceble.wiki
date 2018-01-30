@@ -16,11 +16,21 @@ We only collect when the following actions/events are encountered:
 
 - The script finds and generate logs into `output/logs/no_referer/`
 
-  - Logs become shared/posted to `http://pyfunceble.funilrys.com/api/no-referer`
+  - Shared/posted informations:
+
+    - The extension of the currently tested domain.
+
+  - Shared/posted to `http://pyfunceble.funilrys.com/api/no-referer`
 
 - The script find and generate logs into `output/logs/date_format/`
 
-  - Logs become shared/posted to `http://pyfunceble.funilrys.com/api/date-format`
+  - Shared/posted informations:
+
+    - The extracted date.
+    - The currently tested domain name.
+    - The matched whois server (from `iana-domains-db.json`)
+
+  - Shared/posted to `http://pyfunceble.funilrys.com/api/date-format`
 
 # How to share logs?
 
