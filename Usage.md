@@ -64,8 +64,8 @@ Crafted with ♥ by Nissar Chababy (Funilrys)
 usage: PyFunceble.py [-a] [--cmd-before-end CMD_BEFORE_END] [-c] [-d DOMAIN]
                      [-db] [--debug] [-f FILE] [--filter FILTER] [-ex]
                      [--help] [-h] [--http] [-ip IP] [--less] [-n] [-nl] [-nu]
-                     [-nw] [-p] [--plain] [-q] [-s] [--split] [-t TIMEOUT]
-                     [--travis] [-v]
+                     [-nw] [-p] [--plain] [-q] [--share-logs] [-s] [--split]
+                     [-t TIMEOUT] [--travis] [-v]
 
 A tool to check domains or IP availability (ACTIVE, INACTIVE, INVALID). Also
 described as "[an] excellent script for checking ACTIVE and INACTIVE domain
@@ -73,65 +73,66 @@ names"
 
 optional arguments:
   -a, --all             Output all available informations on screen.
-                        Current value: False
+                        Installed value: False
   --cmd-before-end CMD_BEFORE_END
                         Pass a command before the results (final) commit of
-                        travis mode. Current value: ''
+                        travis mode. Installed value: ''
   -c, --auto-continue, --continue
                         Switch the value of the auto continue mode.
-                        Current value: True
+                        Installed value: True
   -d DOMAIN, --domain DOMAIN
                         Analyze the given domain.
   -db, --database       Switch the value of the usage of a database to store
                         inactive domains of the currently tested list.
-                        Current value: True
-  --debug               Switch the value of the debug mode. Current
+                        Installed value: True
+  --debug               Switch the value of the debug mode. Installed
                         value: False
   -f FILE, --file FILE  Test a file with a list of domains.
   --filter FILTER       Domain to filter.
   -ex, --execution      Switch the dafault value of the execution time
-                        showing. Current value: False
+                        showing. Installed value: False
   --help                Show this help message and exit.
   -h, --host            Switch the value of the generation of hosts file.
-                        Current value: True
+                        Installed value: True
   --http                Switch the value of the usage of HTTP code.
-                        Current value: True
-  -ip IP                Change the ip to print in host file. Current
-                        value: '0.0.0.0'
-  --less                Output less informations on screen. Current
+                        Installed value: True
+  -ip IP                Change the ip to print in host file.
+                        Installed value: '0.0.0.0'
+  --less                Output less informations on screen. Installed
                         value: True
   -n, --no-files        Switch the value the production of output files.
-                        Current value: False
+                        Installed value: False
   -nl, --no-logs        Switch the value of the production of logs files in
-                        case we encounter some errors. Current value:
-                        True
+                        case we encounter some errors. Installed
+                        value: True
   -nu, --no-unified     Switch the value of the production of result.txt as
                         unified result under the output directory.
-                        Current value: True
+                        Installed value: True
   -nw, --no-whois       Switch the value the usage of whois to test domain's
-                        status. Current value: False
+                        status. Installed value: False
   -p, --percentage      Switch the value of the percentage output mode.
-                        Current value: True
+                        Installed value: True
   --plain               Switch the value of the generation of the plain list
-                        of domain. Current value: False
-  -q, --quiet           Run the script in quiet mode. Current value:
-                        False
+                        of domain. Installed value: False
+  -q, --quiet           Run the script in quiet mode. Installed
+                        value: False
+  --share-logs          Activate the sharing of logs to an API which helps
+                        manage logs in order to make PyFunceble a better
+                        script. Installed value: False
   -s, --simple          Switch the value of the simple output mode.
-                        Current value: False
+                        Installed value: False
   --split               Switch the valur of the split of the generated output
-                        files. Current value: True
+                        files. Installed value: True
   -t TIMEOUT, --timeout TIMEOUT
-                        Switch the value of the timeout. Current
+                        Switch the value of the timeout. Installed
                         value: 3
-  --travis              Activate the travis mode. Current value:
+  --travis              Activate the travis mode. Installed value:
                         False
   -v, --version         show program's version number and exit
 
 Crafted with ♥  by Nissar Chababy (Funilrys) with the
 help of https://git.io/vND4m && https://git.io/vND4a
 ```
-
-
 
 # From a Python script or module
 
