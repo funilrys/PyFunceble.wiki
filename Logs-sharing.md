@@ -1,6 +1,6 @@
 Since PyFunceble has the `--share-logs` option, we invite you to share your logs!
 
-# Table of content+
+# Table of content
 
 - [What do we share/ collect?](#what-do-we-share-collect)
 - [How to share logs?](#how-to-share-logs)
