@@ -7,6 +7,11 @@
   - [Get the script](https://github.com/funilrys/PyFunceble/wiki/Installation#get-the-script)
   - [First steps](https://github.com/funilrys/PyFunceble/wiki/Installation#first-steps)
 
+- [Logs sharing](https://github.com/funilrys/PyFunceble/wiki/Logs-sharing)
+
+  - [What do we share/ collect?](https://github.com/funilrys/PyFunceble/wiki/Logs-sharing#what-do-we-share-collect)
+  - [How to share logs?](https://github.com/funilrys/PyFunceble/wiki/Logs-sharing#how-to-share-logs)
+
 - [Usage](https://github.com/funilrys/PyFunceble/wiki/Usage)
 
   - [From a terminal](https://github.com/funilrys/PyFunceble/wiki/Usage#from-a-terminal)
