@@ -19,9 +19,10 @@
 ```
 usage: tool.py [-h] [--autosave-minutes AUTOSAVE_MINUTES] [-c]
                [--commit-autosave-message COMMIT_AUTOSAVE_MESSAGE]
-               [--commit-results-message COMMIT_RESULTS_MESSAGE] [-del]
-               [--dev] [--directory-structure] [-i] [--iana] [-p] [-q]
-               [--share-logs] [--stable] [-t TIMEOUT] [-u] [-v]
+               [--commit-results-message COMMIT_RESULTS_MESSAGE]
+               [-dbr DAYS_BETWEEN_DB_RETEST] [-del] [--dev]
+               [--directory-structure] [-i] [--iana] [-p] [-q] [--share-logs]
+               [--stable] [-t TIMEOUT] [-u] [-v]
 
 This is the tool that comes with the awesome PyFunceble !!"
 
@@ -35,6 +36,9 @@ optional arguments:
                         Replace the default autosave commit message.
   --commit-results-message COMMIT_RESULTS_MESSAGE
                         Replace the default results (final) commit message.
+  -dbr DAYS_BETWEEN_DB_RETEST, --days-between-db-retest DAYS_BETWEEN_DB_RETEST
+                        Set the numbers of day(s) between each retest of
+                        domains present into inactive-db.json
   -del, --delete        Uninstall PyFunceble and all its components.
   --dev                 Activate the download of the developement version of
                         PyFunceble.
@@ -65,7 +69,8 @@ usage: PyFunceble.py [-a] [--cmd-before-end CMD_BEFORE_END] [-c] [-d DOMAIN]
                      [-db] [--debug] [-f FILE] [--filter FILTER] [-ex]
                      [--help] [-h] [--http] [-ip IP] [--less] [-n] [-nl] [-nu]
                      [-nw] [-p] [--plain] [-q] [--share-logs] [-s] [--split]
-                     [-t TIMEOUT] [--travis] [-v]
+                     [-t TIMEOUT] [--travis] [--travis-branch TRAVIS_BRANCH]
+                     [-v]
 
 A tool to check domains or IP availability (ACTIVE, INACTIVE, INVALID). Also
 described as "[an] excellent script for checking ACTIVE and INACTIVE domain
@@ -128,6 +133,9 @@ optional arguments:
                         value: 3
   --travis              Activate the travis mode. Installed value:
                         False
+  --travis-branch TRAVIS_BRANCH
+                        Switch the branch name where we are going to push.
+                        Installed value: 'master'
   -v, --version         show program's version number and exit
 
 Crafted with ♥  by Nissar Chababy (Funilrys) with the
