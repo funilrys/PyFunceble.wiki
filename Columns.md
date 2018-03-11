@@ -150,6 +150,10 @@ Please consider all 3 digits number that are listed in this section as the HTTP 
 
 - All `404` are returned as `INACTIVE`
 
+#### IP with range
+
+- All IPv4 with a range (for example `0.0.0.0/24`) are returned as `ACTIVE`
+
 --------------------------------------------------------------------------------
 
 # HTTP Code
