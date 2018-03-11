@@ -32,6 +32,7 @@ As `PyFunceble.py` have several columns, it's may be a good idea to document the
       - [`*.liveadvert.com`](#liveadvertcom)
       - [`*.skyrock.com`](#skyrockcom)
       - [`*.tumblr.com`](#tumblrcom)
+      - [IP with range](#ip-with-range)
 
 - [HTTP Code](#http-code-1)
 
