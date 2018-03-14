@@ -78,7 +78,11 @@ This status is returned when **all the following cases** are met:
 
 This status is returned when **the following case** is met:
 
-- Domain extension has an invalid format or is unregistered in **[IANA](https://www.iana.org/domains/root/db) Root Zone Database**.
+- Domain does not match `^(?=.{0,253}$)(([a-z0-9][a-z0-9-]{0,61}[a-z0-9]|[a-z0-9])\.)+((?=.*[^0-9])([a-z0-9][a-z0-9-]{0,61}[a-z0-9]|[a-z0-9]))$`
+
+- IP does not match `^(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)`
+
+- Domain extension is unregistered in **[IANA](https://www.iana.org/domains/root/db) Root Zone Database**.
 
   - Understand by this that the extension **is not present into the `iana-domains-db.json` file**.
 
@@ -154,7 +158,7 @@ Please consider all 3 digits number that are listed in this section as the HTTP 
 
 #### `*.wordpress.com`
 
-- All `301` which match `doesn&#8217;t&nbsp;exist` are returned as `INACTIVE`
+- All `301` which match `doesn’t exist` are returned as `INACTIVE`
 
 #### IP with range
 
