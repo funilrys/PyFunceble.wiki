@@ -63,7 +63,9 @@ This status is returned when **one of the following cases** is met:
 
   - _Please note that we don't check if the date is in the past._
 
-- `Lookup().nslookup()` don't return `server can't find domain-name.me: NXDOMAIN`.
+- `Lookup().nslookup()` don't return an error.
+
+  - _Please note that we don't read the returned value._
 
 - `HTTOCode().get()` return one the following code `[100, 101, 200, 201, 202, 203, 204, 205, 206]`.
 
