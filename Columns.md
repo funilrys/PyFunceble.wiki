@@ -32,6 +32,7 @@ As `PyFunceble.py` have several columns, it's may be a good idea to document the
       - [`*.liveadvert.com`](#liveadvertcom)
       - [`*.skyrock.com`](#skyrockcom)
       - [`*.tumblr.com`](#tumblrcom)
+      - [`*.wordpress.com`](#wordpresscom)
       - [IP with range](#ip-with-range)
 
 - [HTTP Code](#http-code-1)
@@ -119,7 +120,7 @@ This source is always returned when the taken decision of the status of the doma
 
 ### Context
 
-As _Funceble_ grows, I thought that a bit of filtering for special cases would be great no I introduced SPECIAL into the sources.
+As _PyFunceble_ grows, I thought that a bit of filtering for special cases would be great no I introduced SPECIAL into the sources.
 
 Please consider all 3 digits number that are listed in this section as the HTTP status code catched by `HTTPCode().get()`.
 
@@ -128,7 +129,7 @@ Please consider all 3 digits number that are listed in this section as the HTTP 
 #### `*.blogspot.*`
 
 - All `404` are returned as `INACTIVE`
-- All `301`
+- All `301` which are blocked by Google or does not exist are returned as `INACTIVE`
 - All `302` which are blocked by Google are returned as `INACTIVE`
 
 #### `*.canalblog.com`
@@ -150,6 +151,10 @@ Please consider all 3 digits number that are listed in this section as the HTTP 
 #### `*.tumblr.com`
 
 - All `404` are returned as `INACTIVE`
+
+#### `*.wordpress.com`
+
+- All `301` which match `doesn&#8217;t&nbsp;exist` are returned as `INACTIVE`
 
 #### IP with range
 
