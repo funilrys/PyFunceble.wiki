@@ -35,7 +35,7 @@ As we use for example `print('hello',end=' ')` which does not exist in Python 2.
 
 ## `colorama`
 
-As I wanted to add some coloration, I choose `colorama` for the job as it offer a portable solution.
+As I wanted to add some coloration, I choose `colorama` for the job as it offers a portable solution.
 
 ## `requests`
 
@@ -70,31 +70,36 @@ For this part, we admit that you are under the PyFunceble directory and have _at
 ├── LICENSE
 ├── PyFunceble.py
 ├── README.md
-├── dir_structure.json
+├── config_production.yaml
+├── dir_structure_production.json
 ├── iana-domains-db.json
-├── output
-│   ├── HTTP_Analytic
-│   │   ├── ACTIVE
-│   │   ├── POTENTIALLY_ACTIVE
-│   │   └── POTENTIALLY_INACTIVE
-│   ├── domains
-│   │   ├── ACTIVE
-│   │   ├── INACTIVE
-│   │   └── INVALID
-│   ├── hosts
-│   │   ├── ACTIVE
-│   │   ├── INACTIVE
-│   │   └── INVALID
-│   ├── logs
-│   │   ├── date_format
-│   │   ├── no_referer
-│   │   ├── percentage
-│   │   └── whois
-│   └── splited
 ├── requirements.txt
 └── tool.py
 
-19 directories, 9 files
+0 directories, 10 files
+```
+
+## Setup configuration
+
+First we have to copy `config_production.yaml` into `config.yaml`
+
+```shell
+$ cp config_production.yaml config.yaml
+```
+
+Then edit config.yaml for your need then let's go to the next part!
+
+### Note
+
+If you do not create `config.yaml` you may get the following exception:
+
+```python
+Traceback (most recent call last):
+  File "./PyFunceble.py", line 3268, in <module>
+    'config.yaml').read())
+  File "./PyFunceble.py", line 3095, in read
+    with open(self.file, 'r', encoding="utf-8") as file:
+FileNotFoundError: [Errno 2] No such file or directory: '/home/PyFunceble/config.yaml'
 ```
 
 ## Test `PyFunceble` execution
