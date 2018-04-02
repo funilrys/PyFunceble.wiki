@@ -28,3 +28,4 @@
 - [Contributors](https://github.com/funilrys/PyFunceble/wiki/Contributors)
 
 - [Special Thanks](https://github.com/funilrys/PyFunceble/wiki/Special-Thanks)
+- [License](https://github.com/funilrys/PyFunceble/wiki/License)
