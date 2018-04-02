@@ -1,7 +1,7 @@
 Welcome to the PyFunceble wiki!
 
 If you want to understand the story behind PyFunceble, I explain it here!
-Not interested? Move to the [Table of Content](https://github.com/funilrys/PyFunceble/wiki/Table-of-Content)
+Not interested? Move to the [Table of Content](https://github.com/funilrys/PyFunceble/wiki/Table-of-Content)!
 
 _____________________________________
 
