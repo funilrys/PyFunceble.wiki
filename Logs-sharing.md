@@ -14,9 +14,9 @@ Since PyFunceble has the `--share-logs` option, we invite you to share your logs
 
 We only collect when the following actions/events are encountered:
 
-- The script finds and generate logs into `output/logs/no_referer/`
+- The script finds and generates logs into `output/logs/no_referer/`
 
-  - Shared/posted informations:
+  - Shared/posted information:
 
     - The extension of the currently tested domain.
 
@@ -24,7 +24,7 @@ We only collect when the following actions/events are encountered:
 
 - The script find and generate logs into `output/logs/date_format/`
 
-  - Shared/posted informations:
+  - Shared/posted information:
 
     - The extracted date.
     - The currently tested domain name.
@@ -63,29 +63,14 @@ We only collect when the following actions/events are encountered:
 
 ## Permanent method
 
-To Permanently activate the logs sharing simply add `--share-logs` to your installation arguments. This way, everytime you execute `PyFunceble.py` if it logs something, it becomes automatically shared with our API.
+To Permanently activate the logs sharing simply replace `share_logs:                   False` with `share_logs:                   True` into your personal `config.yaml`.
 
-Here is an example:
-
-```
-$ ./tool.py --share-logs --installation
-```
+This way, everytime you execute `PyFunceble.py` if it logs something, it becomes automatically shared with our API.
 
 ## Temporary method
 
-**Please note that if you do the following after you used the permanent method, noting is shared with our API.**
+**Please note that if you do the following after you activated the permanent method, noting is shared with our API.**
 
-To reset the previous changes please execute:
-
-```
-$ ./tool.py --production && ./tool.py --installation
-```
-
-or
-
-```
-$ ./tool.py --update && ./tool.py --installation
-```
 
 To share your logs only in the current execution simply add `--share-logs` to your execution arguments.
 

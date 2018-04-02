@@ -145,7 +145,7 @@ I recommend that you simply copy `PyFunceble.py` into your current script or pro
 
 ```python
 """
-This is a basic example which print one of the official output of PyFunceble.
+This is a basic example which prints one of the official output of PyFunceble.
 
 Note:
 - Official output: ACTIVE, INACTIVE, INVALID
@@ -163,7 +163,7 @@ This part is unnecessary but I wanted to document it :smile:
 
 ```python
 """
-This is a loop example which test a list of domain and process some action
+This is a loop example which tests a list of domain and processes some action
     according to one of the official output of PyFunceble.
 
 Note:

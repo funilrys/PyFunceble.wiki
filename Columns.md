@@ -1,4 +1,4 @@
-As `PyFunceble.py` have several columns, it's may be a good idea to document them ! :smile:
+As `PyFunceble.py` have several columns, it's may be a good idea to document them! :smile:
 
 --------------------------------------------------------------------------------
 
@@ -47,7 +47,7 @@ As `PyFunceble.py` have several columns, it's may be a good idea to document the
 
 # Domains
 
-This columns is one of the basic one as it give us the name of the last tested domain or IP.
+This column is one of the basic ones as it gives us the name of the last tested domain or IP.
 
 --------------------------------------------------------------------------------
 
@@ -86,7 +86,7 @@ This status is returned when **the following case** are met:
 
 - Domain extension is unregistered in **[IANA](https://www.iana.org/domains/root/db) Root Zone Database**.
 
-  - Understand by this that the extension **is not present into the `iana-domains-db.json` file**.
+  - Understand by this that the extension **is not present in the `iana-domains-db.json` file**.
 
 # Expiration Date
 
@@ -98,7 +98,7 @@ There's two possible output for this column.
 
 ## A date
 
-Only if we could extract the expiration date from `Lookup().whois()`, the date become formatted like `02-jan-2017`.
+Only if we could extract the expiration date from `Lookup().whois()`, the date becomes formatted like `02-jan-2017`.
 
 --------------------------------------------------------------------------------
 
@@ -116,11 +116,11 @@ This source is returned when **all the following cases** are met:
 
 ## IANA
 
-This source is always returned when the domain have the status `INVALID` as invalid comparaison data come from the **[IANA](https://www.iana.org/domains/root/db) Root Zone Database**.
+This source is always returned when the domain has the status `INVALID` as invalid comparison data come from the **[IANA](https://www.iana.org/domains/root/db) Root Zone Database**.
 
 ## NSLOOKUP
 
-This source is always returned when the taken decision of the status of the domain/IP come from `Lookup().nslookup()` outputs.
+This source is always returned when the taken decision of the status of the domain/IP comes from `Lookup().nslookup()` outputs.
 
 ## SPECIAL
 
@@ -172,22 +172,22 @@ Please consider all 3 digits number that are listed in this section as the HTTP 
 
 _Consider the following as not fixed and open to modifications._
 
-This section represent how each HTTP codes are considered into `PyFunceble`'s code.
+This section represents how each HTTP codes are considered into `PyFunceble`'s code.
 
 We have categorized them into 3 parts.
 
 - Active
 
-  - Consider those one as the one that influence HTTP source logic.
-  - Please note that the domain is automatically introduced into the official outputs but we keep a record into `output/HTTP_Analytic/ACTIVE`.
+  - Consider those ones as the one that influences HTTP source logic.
+  - Please note that the domain is automatically introduced into the official outputs but we keep a record of it `output/HTTP_Analytic/ACTIVE`.
 
 - Potentially Active
 
-  - If the domain status returned by other methods are different from `INACTIVE` or `INVALID` and the HTTP status code is into those list, we save the domain into `output/HTTP_Analytic/POTENTIALLY_ACTIVE`
+  - If the domain status returned by other methods are different from `INACTIVE` or `INVALID` and the HTTP status code is into that list, we save the domain into `output/HTTP_Analytic/POTENTIALLY_ACTIVE`
 
 - Inactive or potentially inactive
 
-  - If the domain status returned by other methods are different from `ACTIVE` and the HTTP status code is into those list, we save the domain into `output/HTTP_Analytic/POTENTIALLY_INACTIVE`
+  - If the domain status returned by other methods are different from `ACTIVE` and the HTTP status code is on that list, we save the domain into `output/HTTP_Analytic/POTENTIALLY_INACTIVE`
 
 ## List of categorized HTTP status code
 

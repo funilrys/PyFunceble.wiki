@@ -27,11 +27,11 @@ Here is the list of requirements:
 - Python 3.x
 - `colorama`
 - `requests`
-- `yaml`
+- `PyYAML`
 
 ## Python 3.x
 
-As we use for example `print('hello',end=' ')` which does not exist in Python 2.x and as I wanted to give a priority to Python 3, Python 3 is required.
+As we use for example `print('hello', end=' ')` which does not exist in Python 2.x and as I wanted to give a priority to Python 3, Python 3 is required.
 
 ## `colorama`
 
