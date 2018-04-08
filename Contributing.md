@@ -9,13 +9,13 @@ The `master` branch is used only for releasing a new version of the code that's 
 In order to gain some time and also understand what you are working on, your pull requests submission as long as your commit descriptions should be clear and complete as much as possible. We do an exception for commit with minor changed but big changes should have a complete description. Please ensure to use the following method when committing a big change.
 
 ```
-$ ./tool.py -p && git commit -S -m "A summary of the commit" -m "A paragraph
+$ ./PyFunceble.py -p && git commit -S -m "A summary of the commit" -m "A paragraph
 > or a sentence explaining what changed, why and its impact."
 ```
 
 All your commits should be signed with **PGP** _(Please read more [here](https://github.com/blog/2144-gpg-signature-verification))_.
 
-Please note the usage of `-S` into the commit command which means that we sign the commit. The usage of `./tool.py -p` ensure that you don't break the code for everyone.
+Please note the usage of `-S` into the commit command which means that we sign the commit. The usage of `./PyFunceble.py -p` ensure that you don't break the code for everyone.
 
 # Coding conventions
 
@@ -23,5 +23,6 @@ Please note the usage of `-S` into the commit command which means that we sign t
 - We make sure that a method, a function, and a class has a doctring.
 - One line should not exceed 100 characters. But there is an exception for regular expressions.
 - We follow at least PEP8.
+- We use **[Black]()**,_The uncompromising Python code formatter_, to format our code.
 - Our code should pass `pylint *.py` with at least a score of 9.95/10.
-- Do not forget to run `./tool.py -p` before any commits.
+- We do not forget to run `./PyFunceble -p` before any commits.
