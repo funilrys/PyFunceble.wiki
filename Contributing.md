@@ -19,9 +19,8 @@ Please note the usage of `-S` into the commit command which means that we sign t
 
 # Coding conventions
 
-- We intend using tabs.
-- We make sure that a method, a function, and a class has a doctring.
-- One line should not exceed 100 characters. But there is an exception for regular expressions.
+- We make sure that a method, a function, and a class **has a doctring**.
+- One line should not exceed 100 characters. But there is an exception for regular expressions or a long string assignment.
 - We follow at least PEP8.
 - We use **[Black]()**,_The uncompromising Python code formatter_, to format our code.
 - Our code should pass `pylint *.py` with at least a score of 9.95/10.
