@@ -2,32 +2,32 @@ Please note that this page doesn't apply in the case that you use **PyFunceble**
 
 # Table of content
 
-- [Requirements](#requirements)
+-   [Requirements](#requirements)
 
-  - [Python 3.x](#python-3x)
-  - [`colorama`](#colorama)
-  - [`requests`](#requests)
-  - [`PyYAML`](#pyyaml)
+    -   [Python 3.x](#python-3x)
+    -   [`colorama`](#colorama)
+    -   [`requests`](#requests)
+    -   [`PyYAML`](#pyyaml)
 
-- [Get the script](#get-the-script)
+-   [Get the script](#get-the-script)
 
-  - [From GitHub](#from-github)
+    -   [From GitHub](#from-github)
 
-- [First steps](#first-steps)
+-   [First steps](#first-steps)
 
-  - [Test `PyFunceble` execution](#test-pyfunceble-execution)
-  - [Setup `PyFunceble`](#setup-pyfunceble)
+    -   [Test `PyFunceble` execution](#test-pyfunceble-execution)
+    -   [Setup `PyFunceble`](#setup-pyfunceble)
 
---------------------------------------------------------------------------------
+* * *
 
 # Requirements
 
 Here is the list of requirements:
 
-- Python 3.x
-- `colorama`
-- `requests`
-- `PyYAML`
+-   Python 3.x
+-   `colorama`
+-   `requests`
+-   `PyYAML`
 
 ## Python 3.x
 
@@ -45,41 +45,80 @@ As we use `requests` when calling all [`Lookup()`](https://github.com/funilrys/P
 
 As our configuration file is written in `.yaml`, `PyYAML` is required.
 
---------------------------------------------------------------------------------
+* * *
 
-# Get the script
+# Get PyFunceble
 
-## From GitHub
+## Stable version
 
-Execute the following and go the next part
+### Before `0.60.84-beta`
 
 ```shell
 $ git clone https://github.com/funilrys/PyFunceble.git && cd PyFunceble && git checkout dev
 ```
 
---------------------------------------------------------------------------------
+## Developement version
+
+The dev version of PyFunceble represents the `dev` branch.
+It's intended for the developement of next features but is always usable. Indeed, I do not push to the dev branch until I'm sure that the new commit does not break or introduce critical issue under PyFunceble.
+
+### For developpement
+
+Execute the following and let's hack PyFunceble!
+
+Please note that we recommend that you develop PyFunceble under a virtualenv this way we ensure that it should work correctly.
+
+```shell
+$ git clone https://github.com/funilrys/PyFunceble.git
+$ cd PyFunceble && git checkout dev && virtualenv venv
+$ source venv/bin/activate && pip3 install -e .
+```
+
+### For usage
+
+#### Pure Python method
+
+Execute the following and enjoy PyFunceble!
+
+```shell
+$ git clone https://github.com/funilrys/PyFunceble.git
+$ cd PyFunceble && git checkout dev
+$ python3 setup.py test && python3 setup.py install
+```
+
+#### Using `pip`
+
+Execute the following and enjoy PyFunceble!
+
+```shell
+$ pip3 install git+https://github.com/funilrys/PyFunceble.git@dev#egg=PyFunceble
+```
+
+* * *
 
 # First steps
 
+## Stable version
+
+### Before `0.60.84-beta`
+
 For this part, we admit that you are under the PyFunceble directory and have _at least_ the following `tree` output.
 
-```
-.
-├── CODE_OF_CONDUCT.md
-├── CONTRIBUTING.md
-├── LICENSE
-├── PyFunceble.py
-├── README.md
-├── config_production.yaml
-├── dir_structure_production.json
-├── iana-domains-db.json
-├── requirements.txt
-└── tool.py
+    .
+    ├── CODE_OF_CONDUCT.md
+    ├── CONTRIBUTING.md
+    ├── LICENSE
+    ├── PyFunceble.py
+    ├── README.md
+    ├── config_production.yaml
+    ├── dir_structure_production.json
+    ├── iana-domains-db.json
+    ├── requirements.txt
+    └── tool.py
 
-0 directories, 10 files
-```
+    0 directories, 10 files
 
-## Setup configuration
+#### Setup configuration
 
 First we have to copy `config_production.yaml` into `config.yaml`
 
@@ -89,7 +128,7 @@ $ cp config_production.yaml config.yaml
 
 Then edit config.yaml for your need then let's go to the next part!
 
-### Note
+#### Note
 
 If you do not create `config.yaml` you may get the following exception:
 
@@ -102,7 +141,7 @@ Traceback (most recent call last):
 FileNotFoundError: [Errno 2] No such file or directory: '/home/PyFunceble/config.yaml'
 ```
 
-## Test `PyFunceble` execution
+#### Test `PyFunceble` execution
 
 A simple way to test if everything is working correctly is to try to start our new tool.
 
@@ -115,3 +154,9 @@ $ ./PyFunceble.py
 If you do not get any output and any Exception congratulation :tada::tada: **PyFunceble** is working perfectly you can [start to use PyFunceble](https://github.com/funilrys/PyFunceble/wiki/Usage) !! :clap::clap:
 
 If not, please fill an issue [here](https://github.com/funilrys/PyFunceble/issues/new?title=`PyFunceble`%20not%20working%20correctly).
+
+### After `0.60.84-beta`
+
+After `0.60.84-beta` we do not require any directory structure. Indeed, the system build the directory structure for you!
+
+Simply use PyFunceble and happy cleaning!
