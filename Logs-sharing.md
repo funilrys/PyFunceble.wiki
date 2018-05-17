@@ -4,7 +4,7 @@ Since PyFunceble has the `--share-logs` option, we invite you to share your logs
 
 -   [What do we share/ collect?](#what-do-we-share-collect)
 -   [How to share logs?](#how-to-share-logs)
-
+    -   [Note for recent users](#note-for-recent-users)
     -   [Permanent method](#permanent-method)
     -   [Temporary method](#temporary-method)
 

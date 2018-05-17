@@ -9,14 +9,14 @@ Please note that this page doesn't apply in the case that you use **PyFunceble**
     -   [`requests`](#requests)
     -   [`PyYAML`](#pyyaml)
 
--   [Get the script](#get-the-script)
+-   [Get PyFunceble](#get-pyfunceble)
 
-    -   [From GitHub](#from-github)
+    -   [Stable version](#stable-version)
+    -   [Developement version](#developement-version)
 
 -   [First steps](#first-steps)
 
-    -   [Test `PyFunceble` execution](#test-pyfunceble-execution)
-    -   [Setup `PyFunceble`](#setup-pyfunceble)
+    -   [Stable version](#stable-version-1)
 
 * * *
 

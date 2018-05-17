@@ -1,15 +1,15 @@
 # Table of Content
 
--   [From a terminal](#from-a-terminal)
+-   [Before `0.60.84-beta`](#before-06084-beta)
 
-    -   [`PyFunceble.py`](#pyfunceblepy)
+    -   [From a terminal](#from-a-terminal)
+    -   [From a Python script or module](#from-a-python-script-or-module)
 
--   [From a Python script or module](#from-a-python-script-or-module)
+-   [After `0.60.84-beta`](#after-06084-beta)
 
-    -   [Version requirement](#version-requirement)
-    -   [`import` recommendation](#import-recommendation)
-    -   [Basic example](#basic-example)
-    -   [Loop example](#loop-example)
+    -   [From a terminal](#from-a-terminal-1)
+    -   [From a Python script or module](#from-a-python-script-or-module-1)
+
 
 # Before `0.60.84-beta`
 
