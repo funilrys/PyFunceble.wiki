@@ -100,6 +100,12 @@ $ pip3 install git+https://github.com/funilrys/PyFunceble.git@dev#egg=PyFunceble
 
 ## Stable version
 
+### After `0.60.84-beta`
+
+After `0.60.84-beta` we do not require any directory structure. Indeed, the system build the directory structure for you!
+
+Simply use PyFunceble and happy cleaning!
+
 ### Before `0.60.84-beta`
 
 For this part, we admit that you are under the PyFunceble directory and have _at least_ the following `tree` output.
@@ -154,9 +160,3 @@ $ ./PyFunceble.py
 If you do not get any output and any Exception congratulation :tada::tada: **PyFunceble** is working perfectly you can [start to use PyFunceble](https://github.com/funilrys/PyFunceble/wiki/Usage) !! :clap::clap:
 
 If not, please fill an issue [here](https://github.com/funilrys/PyFunceble/issues/new?title=`PyFunceble`%20not%20working%20correctly).
-
-### After `0.60.84-beta`
-
-After `0.60.84-beta` we do not require any directory structure. Indeed, the system build the directory structure for you!
-
-Simply use PyFunceble and happy cleaning!
