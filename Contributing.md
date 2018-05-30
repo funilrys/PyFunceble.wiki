@@ -9,7 +9,7 @@ The `master` branch is used only for releasing a new or stable version of the co
 In order to gain some time and also understand what you are working on, your pull requests submission as long as your commit descriptions should be clear and complete as much as possible. We do an exception for commit with minor changed but big changes should have a complete description. Please ensure to use the following method when committing a big change.
 
 ```
-$ PyFunceble.py -p && git commit -S -m "A summary of the commit" -m "A paragraph
+$ PyFunceble --production && git commit -S -m "A summary of the commit" -m "A paragraph
 > or a sentence explaining what changed, why and its impact."
 ```
 
@@ -23,4 +23,4 @@ Please note the usage of `-S` into the commit command which means that we sign t
 - One line should not exceed 100 characters. But there is an exception for regular expressions or a long string assignment.
 - We use **[Black](https://github.com/ambv/black)**,_The uncompromising Python code formatter_, to format our code.
 - Our code should pass `pylint PyFunceble && pylint tests/*.py` with at least a score of 10.00/10.00
-- We do not forget to run `PyFunceble -p` before any commits.
+- We do not forget to run `black PyFunceble && black tests/*.py && PyFunceble --production` before any commits.
