@@ -11,5 +11,6 @@ Thanks to those awesome peoples for their awesome and crazy idea(s) and or contr
 
 -   Mitchell Krog - [@mitchellkrogza](https://github.com/mitchellkrogza)
 -   Odyseus - [@Odyseus](https://github.com/Odyseus)
+-   Reza Rizqullah - [@ybreza](https://github.com/ybreza)
 -   WaLLy3K - [@WaLLy3K](https://github.com/WaLLy3K)
 -   xxcriticxx - [@xxcriticxx](https://github.com/xxcriticxx)
