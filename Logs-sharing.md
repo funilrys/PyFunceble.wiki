@@ -1,12 +1,18 @@
 Since PyFunceble has the `--share-logs` option, we invite you to share your logs!
 
-# Table of content
 
--   [What do we share/ collect?](#what-do-we-share-collect)
--   [How to share logs?](#how-to-share-logs)
-    -   [Note for recent users](#note-for-recent-users)
-    -   [Permanent method](#permanent-method)
-    -   [Temporary method](#temporary-method)
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
+
+<!-- code_chunk_output -->
+
+* [What do we share/ collect?](#what-do-we-share-collect)
+* [How to share logs?](#how-to-share-logs)
+	* [Note for recent users](#note-for-recent-users)
+		* [Older version ? No problem we get you covered!](#older-version-no-problem-we-get-you-covered)
+			* [Permanent method](#permanent-method)
+			* [Temporary method](#temporary-method)
+
+<!-- /code_chunk_output -->
 
 * * *
 
@@ -14,23 +20,23 @@ Since PyFunceble has the `--share-logs` option, we invite you to share your logs
 
 We only collect when the following actions/events are encountered:
 
--   The script finds and generates logs into `output/logs/no_referer/`
+*   The script finds and generates logs into `output/logs/no_referer/`
 
-    -   Shared/posted information:
+    *   Shared/posted information:
 
-        -   The extension of the currently tested domain.
+        *   The extension of the currently tested domain.
 
-    -   Shared/posted to `http://pyfunceble.funilrys.com/api/no-referer`
+    *   Shared/posted to `http://pyfunceble.funilrys.com/api/no-referer`
 
--   The script find and generate logs into `output/logs/date_format/`
+*   The script find and generate logs into `output/logs/date_format/`
 
-    -   Shared/posted information:
+    *   Shared/posted information:
 
-        -   The extracted date.
-        -   The currently tested domain name.
-        -   The matched whois server (from `iana-domains-db.json`)
+        *   The extracted date.
+        *   The currently tested domain name.
+        *   The matched whois server (from `iana-domains-db.json`)
 
-    -   Shared/posted to `http://pyfunceble.funilrys.com/api/date-format`
+    *   Shared/posted to `http://pyfunceble.funilrys.com/api/date-format`
 
 # How to share logs?
 
@@ -73,15 +79,15 @@ to
 
 into your personal `.PyFunceble.yaml`.
 
-### Older version ? No problem we get you covered!
+## Older version ? No problem we get you covered!
 
-#### Permanent method
+### Permanent method
 
 To Permanently activate the logs sharing simply replace `share_logs:                   False` with `share_logs:                   True` into your personal `config.yaml`.
 
 This way, everytime you execute `PyFunceble.py` if it logs something, it becomes automatically shared with our API.
 
-#### Temporary method
+### Temporary method
 
 **Please note that if you do the following after you activated the permanent method, noting is shared with our API.**
 

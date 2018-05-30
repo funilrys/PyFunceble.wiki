@@ -1,14 +1,27 @@
-# Table of Content
 
--   [Before `0.60.84-beta`](#before-06084-beta)
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
 
-    -   [From a terminal](#from-a-terminal)
-    -   [From a Python script or module](#from-a-python-script-or-module)
+<!-- code_chunk_output -->
 
--   [After `0.60.84-beta`](#after-06084-beta)
+* [Before `0.60.84-beta`](#before-06084-beta)
+	* [From a terminal](#from-a-terminal)
+		* [`PyFunceble.py`](#pyfunceblepy)
+	* [From a Python script or module](#from-a-python-script-or-module)
+		* [Version requirement](#version-requirement)
+		* [`import` recommendation](#import-recommendation)
+		* [Basic example](#basic-example)
+		* [Loop example](#loop-example)
+* [After `0.60.84-beta`](#after-06084-beta)
+	* [From a terminal](#from-a-terminal-1)
+		* [`PyFunceble`](#pyfunceble)
+	* [From a Python script or module](#from-a-python-script-or-module-1)
+		* [Version requirement](#version-requirement-1)
+		* [`import` recommendation](#import-recommendation-1)
+		* [Basic example](#basic-example-1)
+		* [Loop example](#loop-example-1)
 
-    -   [From a terminal](#from-a-terminal-1)
-    -   [From a Python script or module](#from-a-python-script-or-module-1)
+<!-- /code_chunk_output -->
+
 
 
 # Before `0.60.84-beta`
@@ -150,8 +163,8 @@ I recommend that you simply copy `PyFunceble.py` into your current script or pro
 This is a basic example which prints one of the official output of PyFunceble.
 
 Note:
-- Official output: ACTIVE, INACTIVE, INVALID
-- You should always use PyFunceble().test() as it's the method which is specially
+* Official output: ACTIVE, INACTIVE, INVALID
+* You should always use PyFunceble().test() as it's the method which is specially
     suited for `__name__ != '__main__'` usage.
 """
 from PyFunceble import PyFunceble
@@ -169,8 +182,8 @@ This is a loop example which tests a list of domain and processes some action
     according to one of the official output of PyFunceble.
 
 Note:
-- Official output: ACTIVE, INACTIVE, INVALID
-- You should always use PyFunceble().test() as it's the method which is specially
+* Official output: ACTIVE, INACTIVE, INVALID
+* You should always use PyFunceble().test() as it's the method which is specially
     suited for `__name__ != '__main__'` usage.
 """
 from PyFunceble import PyFunceble
@@ -329,7 +342,7 @@ I recommend that you simply copy `PyFunceble.py` into your current script or pro
 This is a basic example which prints one of the official output of PyFunceble.
 
 Note:
-- Official output: ACTIVE, INACTIVE, INVALID
+* Official output: ACTIVE, INACTIVE, INVALID
 """
 from PyFunceble import test as PyFunceble
 
@@ -346,8 +359,8 @@ This is a loop example which tests a list of domain and processes some action
     according to one of the official output of PyFunceble.
 
 Note:
-- Official output: ACTIVE, INACTIVE, INVALID
-- You should always use PyFunceble().test() as it's the method which is specially
+* Official output: ACTIVE, INACTIVE, INVALID
+* You should always use PyFunceble().test() as it's the method which is specially
     suited for `__name__ != '__main__'` usage.
 """
 from PyFunceble import test as PyFunceble

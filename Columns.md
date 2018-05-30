@@ -2,46 +2,40 @@ As `PyFunceble.py` have several columns, it's may be a good idea to document the
 
 --------------------------------------------------------------------------------
 
-# Table of Content
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=8 orderedList=false} -->
 
-- [Domains](#domains)
-- [Status](#status)
+<!-- code_chunk_output -->
 
-  - [ACTIVE](#active)
-  - [INACTIVE](#inactive)
-  - [INVALID](s#invalid)
+* [Domains](#domains)
+* [Status](#status)
+	* [ACTIVE](#active)
+	* [INACTIVE](#inactive)
+	* [INVALID](#invalid)
+* [Expiration Date](#expiration-date)
+	* [Unknown](#unknown)
+	* [A date](#a-date)
+* [Source](#source)
+	* [HTTP Code](#http-code)
+	* [IANA](#iana)
+	* [NSLOOKUP](#nslookup)
+	* [SPECIAL](#special)
+		* [Context](#context)
+		* [List of `SPECIAL` cases](#list-of-special-cases)
+			* [`*.blogspot.*`](#blogspot)
+			* [`*.canalblog.com`](#canalblogcom)
+			* [`*.doubleclick.net`](#doubleclicknet)
+			* [`*.liveadvert.com`](#liveadvertcom)
+			* [`*.skyrock.com`](#skyrockcom)
+			* [`*.tumblr.com`](#tumblrcom)
+			* [`*.wordpress.com`](#wordpresscom)
+			* [IP with range](#ip-with-range)
+* [HTTP Code](#http-code-1)
+	* [List of categorized HTTP status code](#list-of-categorized-http-status-code)
+		* [As active](#as-active)
+		* [As potentially active](#as-potentially-active)
+		* [As inactive or potentially inactive](#as-inactive-or-potentially-inactive)
 
-- [Expiration Date](#expiration-date)
-
-  - [Unknown](#unknown)
-  - [A date](#a-date)
-
-- [Source](#source)
-
-  - [HTTP Code](#http-code)
-  - [IANA](#iana)
-  - [NSLOOKUP](#nslookup)
-  - [SPECIAL](#special)
-
-    - [Context](#context)
-    - [List of `SPECIAL` cases](#list-of-special-cases)
-
-      - [`*.blogspot.*`](#blogspot)
-      - [`*.canalblog.com`](#canalblogcom)
-      - [`*.doubleclick.net`](#doubleclicknet)
-      - [`*.liveadvert.com`](#liveadvertcom)
-      - [`*.skyrock.com`](#skyrockcom)
-      - [`*.tumblr.com`](#tumblrcom)
-      - [`*.wordpress.com`](#wordpresscom)
-      - [IP with range](#ip-with-range)
-
-- [HTTP Code](#http-code-1)
-
-  - [List of categorized HTTP status code](#list-of-categorized-http-status-code)
-
-    - [As active](#as-active)
-    - [As potentially active](#as-potentially-active)
-    - [As inactive or potentially inactive](#as-inactive-or-potentially-inactive)
+<!-- /code_chunk_output -->
 
 --------------------------------------------------------------------------------
 

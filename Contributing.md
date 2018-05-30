@@ -1,5 +1,6 @@
 I'm really glad you're reading this because we need contributions to make this tool one of the best tool on the Internet!
 
+
 # Submitting changes
 
 Before anything, please keep in mind the following. If one or more of those conditions are not filled. Your Pull Request to PyFunceble will not be merged.

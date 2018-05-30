@@ -1,22 +1,35 @@
 Please note that this page doesn't apply in the case that you use **PyFunceble** inside another Python script.
 
-# Table of content
+* * *
 
--   [Requirements](#requirements)
 
-    -   [Python 3.x](#python-3x)
-    -   [`colorama`](#colorama)
-    -   [`requests`](#requests)
-    -   [`PyYAML`](#pyyaml)
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
 
--   [Get PyFunceble](#get-pyfunceble)
+<!-- code_chunk_output -->
 
-    -   [Stable version](#stable-version)
-    -   [Developement version](#developement-version)
+* [Requirements](#requirements)
+	* [Python 3.x](#python-3x)
+	* [`colorama`](#colorama)
+	* [`requests`](#requests)
+	* [`PyYAML`](#pyyaml)
+* [Get PyFunceble](#get-pyfunceble)
+	* [Stable version](#stable-version)
+		* [Before `0.60.84-beta`](#before-06084-beta)
+	* [Developement version](#developement-version)
+		* [For developpement](#for-developpement)
+		* [For usage](#for-usage)
+			* [Pure Python method](#pure-python-method)
+			* [Using `pip`](#using-pip)
+* [First steps](#first-steps)
+	* [Stable version](#stable-version-1)
+		* [After `0.60.84-beta`](#after-06084-beta)
+		* [Before `0.60.84-beta`](#before-06084-beta-1)
+			* [Setup configuration](#setup-configuration)
+			* [Note](#note)
+			* [Test `PyFunceble` execution](#test-pyfunceble-execution)
 
--   [First steps](#first-steps)
+<!-- /code_chunk_output -->
 
-    -   [Stable version](#stable-version-1)
 
 * * *
 
