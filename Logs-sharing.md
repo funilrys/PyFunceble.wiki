@@ -5,12 +5,12 @@ Since PyFunceble has the `--share-logs` option, we invite you to share your logs
 
 <!-- code_chunk_output -->
 
-* [What do we share/ collect?](#what-do-we-share-collect)
-* [How to share logs?](#how-to-share-logs)
-	* [Note for recent users](#note-for-recent-users)
-		* [Older version ? No problem we get you covered!](#older-version-no-problem-we-get-you-covered)
-			* [Permanent method](#permanent-method)
-			* [Temporary method](#temporary-method)
+- [What do we share/ collect?](#what-do-we-share--collect)
+- [How to share logs?](#how-to-share-logs)
+    - [Note for recent users](#note-for-recent-users)
+    - [Older version ? No problem we get you covered!](#older-version-no-problem-we-get-you-covered)
+        - [Permanent method](#permanent-method)
+        - [Temporary method](#temporary-method)
 
 <!-- /code_chunk_output -->
 
