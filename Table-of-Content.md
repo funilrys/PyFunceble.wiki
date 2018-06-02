@@ -33,12 +33,12 @@
                 * [Test `PyFunceble` execution](https://github.com/funilrys/PyFunceble/wiki/Installation#test-pyfunceble-execution)
 *   [Logs sharing](https://github.com/funilrys/PyFunceble/wiki/Logs-sharing)
 
-    * [What do we share/ collect?](https://github.com/funilrys/PyFunceble/wiki/Usage#what-do-we-share-collect)
-    * [How to share logs?](https://github.com/funilrys/PyFunceble/wiki/Usage#how-to-share-logs)
-        * [Note for recent users](https://github.com/funilrys/PyFunceble/wiki/Usage#note-for-recent-users)
-        * [Older version ? No problem we get you covered!](https://github.com/funilrys/PyFunceble/wiki/Usage#older-version-no-problem-we-get-you-covered)
-            * [Permanent method](https://github.com/funilrys/PyFunceble/wiki/Usage#permanent-method)
-            * [Temporary method](https://github.com/funilrys/PyFunceble/wiki/Usage#temporary-method)
+    * [What do we share/ collect?](https://github.com/funilrys/PyFunceble/wiki/Logs-sharing#what-do-we-share-collect)
+    * [How to share logs?](https://github.com/funilrys/PyFunceble/wiki/Logs-sharing#how-to-share-logs)
+        * [Note for recent users](https://github.com/funilrys/PyFunceble/wiki/Logs-sharing#note-for-recent-users)
+        * [Older version ? No problem we get you covered!](https://github.com/funilrys/PyFunceble/wiki/Logs-sharing#older-version-no-problem-we-get-you-covered)
+            * [Permanent method](https://github.com/funilrys/PyFunceble/wiki/Logs-sharing#permanent-method)
+            * [Temporary method](https://github.com/funilrys/PyFunceble/wiki/Logs-sharing#temporary-method)
 *   [Usage](https://github.com/funilrys/PyFunceble/wiki/Usage)
 
     * [After `0.60.84-beta`](https://github.com/funilrys/PyFunceble/wiki/Usage#after-06084-beta)
