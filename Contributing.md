@@ -16,7 +16,7 @@ $ PyFunceble --production && git commit -S -m "A summary of the commit" -m "A pa
 
 All your commits should be signed with **PGP** _(Please read more [here](https://github.com/blog/2144-gpg-signature-verification))_.
 
-Please note the usage of `-S` into the commit command which means that we sign the commit. The usage of `PyFunceble.py -p` ensure that you don't break the code for everyone.
+Please note the usage of `-S` into the commit command which means that we sign the commit. The usage of `PyFunceble --production` update `version.yaml` and `directory_structure_production.json` automatically. 
 
 # Coding conventions
 
