@@ -1,32 +1,30 @@
-Please note that this page doesn't apply in the case that you use **PyFunceble** inside another Python script.
-
-* * *
-
-
 <!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
 
 <!-- code_chunk_output -->
 
-* [Requirements](#requirements)
-	* [Python 3.x](#python-3x)
-	* [`colorama`](#colorama)
-	* [`requests`](#requests)
-	* [`PyYAML`](#pyyaml)
-* [Get PyFunceble](#get-pyfunceble)
-	* [Stable version](#stable-version)
-		* [Before `0.60.84-beta`](#before-06084-beta)
-	* [Developement version](#developement-version)
-		* [For developpement](#for-developpement)
-		* [For usage](#for-usage)
-			* [Pure Python method](#pure-python-method)
-			* [Using `pip`](#using-pip)
-* [First steps](#first-steps)
-	* [Stable version](#stable-version-1)
-		* [After `0.60.84-beta`](#after-06084-beta)
-		* [Before `0.60.84-beta`](#before-06084-beta-1)
-			* [Setup configuration](#setup-configuration)
-			* [Note](#note)
-			* [Test `PyFunceble` execution](#test-pyfunceble-execution)
+- [Requirements](#requirements)
+	- [Python 3.x](#python-3x)
+	- [`colorama`](#colorama)
+	- [`requests`](#requests)
+	- [`PyYAML`](#pyyaml)
+- [Get PyFunceble](#get-pyfunceble)
+	- [Stable version](#stable-version)
+		- [After `0.60.84-beta`](#after-06084-beta)
+			- [Pure Python method](#pure-python-method)
+			- [Using `pip`](#using-pip)
+		- [Before `0.60.84-beta`](#before-06084-beta)
+	- [Developement version](#developement-version)
+		- [For developpement](#for-developpement)
+		- [For usage](#for-usage)
+			- [Pure Python method](#pure-python-method)
+			- [Using `pip`](#using-pip)
+- [First steps](#first-steps)
+	- [Stable version](#stable-version)
+		- [After `0.60.84-beta`](#after-06084-beta)
+		- [Before `0.60.84-beta`](#before-06084-beta)
+			- [Setup configuration](#setup-configuration)
+			- [Note](#note)
+			- [Test `PyFunceble` execution](#test-pyfunceble-execution)
 
 <!-- /code_chunk_output -->
 
@@ -63,6 +61,27 @@ As our configuration file is written in `.yaml`, `PyYAML` is required.
 # Get PyFunceble
 
 ## Stable version
+
+### After `0.60.84-beta`
+
+#### Pure Python method
+
+Execute the following and enjoy PyFunceble!
+
+```shell
+$ git clone https://github.com/funilrys/PyFunceble.git
+$ cd PyFunceble
+$ python3 setup.py test && python3 setup.py install
+```
+
+#### Using `pip`
+
+Execute the following and enjoy PyFunceble!
+
+```shell
+$ pip3 install git+https://github.com/funilrys/PyFunceble.git@master#egg=PyFunceble
+```
+
 
 ### Before `0.60.84-beta`
 
