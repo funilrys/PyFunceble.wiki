@@ -1,0 +1,1 @@
+For latest and most up to date documentation, please visit [https://pyfunceble.readthedocs.io/](https://pyfunceble.readthedocs.io/)
